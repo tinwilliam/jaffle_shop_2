@@ -1,3 +1,8 @@
+![dbt](https://img.shields.io/badge/dbt-Fusion-FF694B?logo=dbt&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-Data%20Platform-FF3621?logo=databricks&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Analytics-4479A1?logo=postgresql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Versioning-181717?logo=github&logoColor=white)
+
 # Jaffle Shop – Projet dbt & Databricks
 
 ## Présentation
