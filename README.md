@@ -13,9 +13,31 @@ Il s'appuie sur le jeu de données Jaffle Shop et met en œuvre une architecture
 
 ## Architecture du projet
 
-- **Bronze** : ingestion et préparation initiale des données sources.
-- **Silver** : nettoyage, normalisation et transformation des données.
-- **Gold** : préparation des données métier destinées à l'analyse.
+## Architecture Medallion
+
+Le projet suit une architecture Medallion organisée en trois couches :
+
+- **Bronze** : données brutes issues des sources.
+- **Silver** : données nettoyées et structurées.
+- **Gold** : données préparées pour les besoins analytiques.
+
+```mermaid
+flowchart LR
+    A[Sources de données] --> B[Bronze]
+    B --> C[Silver]
+    C --> D[Gold]
+    D --> E[Analyses et reporting]
+
+    subgraph Databricks
+        B
+        C
+        D
+    end
+
+    style B fill:#CD7F32,color:#fff,stroke:#8B5A2B
+    style C fill:#A7A9AC,color:#000,stroke:#707070
+    style D fill:#E5B80B,color:#000,stroke:#B8860B
+```
 
 ## Technologies utilisées
 
