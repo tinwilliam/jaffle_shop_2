@@ -1,0 +1,65 @@
+# Jaffle Shop – Projet dbt & Databricks
+
+## Présentation
+
+Ce projet a été réalisé dans le cadre de mon apprentissage de dbt et de la transformation de données sur Databricks.
+
+Il s'appuie sur le jeu de données Jaffle Shop et met en œuvre une architecture de données en trois couches : Bronze, Silver et Gold.
+
+## Architecture du projet
+
+- **Bronze** : ingestion et préparation initiale des données sources.
+- **Silver** : nettoyage, normalisation et transformation des données.
+- **Gold** : préparation des données métier destinées à l'analyse.
+
+## Technologies utilisées
+
+- Databricks
+- dbt Fusion
+- SQL
+- YAML
+- Python
+
+## Structure du projet
+
+```text
+jaffle_shop_2/
+├── analyses/
+├── macros/
+├── models/
+├── seeds/
+├── snapshots/
+├── tests/
+├── dbt_project.yml
+├── packages.yml
+└── profiles.example.yml
+```
+
+## Configuration
+
+1. Cloner le dépôt Git.
+2. Installer dbt Fusion et disposer d'un environnement Databricks.
+3. Configurer son profil dans `~/.dbt/profiles.yml`, en s'appuyant sur `profiles.example.yml`.
+4. Adapter les paramètres à son workspace Databricks.
+
+**Important :** les identifiants de connexion et les tokens ne doivent jamais être publiés dans le dépôt.
+
+## Commandes d'exploitation dbt
+
+Les commandes suivantes s'exécutent depuis la racine du projet dbt.
+
+| Commande | Description |
+|---|---|
+| `dbt debug` | Vérifie la configuration du projet et la connexion à Databricks. |
+| `dbt run` | Exécute les modèles dbt et matérialise les transformations. |
+| `dbt test` | Exécute les tests définis dans le projet. |
+| `dbt docs generate` | Génère la documentation du projet dbt. |
+| `dbt docs serve` | Lance un serveur local pour consulter la documentation. |
+
+## Objectifs pédagogiques
+
+- Découvrir dbt.
+- Organiser un projet SQL.
+- Mettre en œuvre une architecture Medallion.
+- Utiliser les tests, macros et fichiers YAML.
+- Connecter dbt à Databricks.

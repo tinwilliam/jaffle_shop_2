@@ -1,0 +1,22 @@
+jaffle_shop_2:
+  target: dev
+  outputs:
+    dev:
+      type: databricks (type de connecteur)
+      database: dbtcatalog
+      schema: default
+      host: dbc-...(dans databricks)
+      http_path: /sql/1.0/warehouses/...(dans databricks)
+      token: token_databricks
+      auth_type: token
+      threads: 16
+  
+    prod:
+      type: databricks (type de connecteur)
+      database: dbtcatalog_prod
+      schema: default
+      host: dbc-...(dans databricks)
+      http_path: /sql/1.0/warehouses/...(dans databricks)
+      token: token_databricks
+      auth_type: token
+      threads: 16

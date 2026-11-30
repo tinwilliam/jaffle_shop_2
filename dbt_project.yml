@@ -1,0 +1,31 @@
+name: jaffle_shop_2
+
+profile: jaffle_shop_2
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+
+  jaffle_shop_2:
+    bronze:
+      +materialized: table
+      +schema: bronze
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
+
+seeds:
+  jaffle_shop_2:
+    +schema: bronze
+
+
+
