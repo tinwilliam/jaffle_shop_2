@@ -1,6 +1,8 @@
-![dbt](https://img.shields.io/badge/dbt-Fusion-FF694B?logo=dbt&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-Data%20Platform-FF3621?logo=databricks&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Analytics-4479A1?logo=postgresql&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![dbt Fusion](https://img.shields.io/badge/dbt_Fusion-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-Versioning-181717?logo=github&logoColor=white)
 
 # Jaffle Shop – Projet dbt & Databricks
@@ -11,9 +13,7 @@ Ce projet a été réalisé dans le cadre de mon apprentissage de dbt et de la t
 
 Il s'appuie sur le jeu de données Jaffle Shop et met en œuvre une architecture de données en trois couches : Bronze, Silver et Gold.
 
-## Architecture du projet
-
-## Architecture Medallion
+## Architecture du projet : Medallion
 
 Le projet suit une architecture Medallion organisée en trois couches :
 
@@ -39,13 +39,6 @@ flowchart LR
     style D fill:#E5B80B,color:#000,stroke:#B8860B
 ```
 
-## Technologies utilisées
-
-- Databricks
-- dbt Fusion
-- SQL
-- YAML
-- Python
 
 ## Structure du projet
 
